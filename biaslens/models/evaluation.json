@@ -1,0 +1,166 @@
+{
+  "model_version": "biaslens-tfidf-lr-20261027T065400Z-74d0f9e2",
+  "evaluated_at": "2026-10-27T06:54:10.643818+00:00",
+  "dataset": "data/development/biaslens_dev.jsonl",
+  "split": "test",
+  "synthetic": true,
+  "n_examples": 22,
+  "n_excluded_insufficient_context": 12,
+  "labels": [
+    "confirmation_bias",
+    "anchoring_bias",
+    "availability_heuristic",
+    "overconfidence_bias",
+    "in_group_bias",
+    "sunk_cost_fallacy"
+  ],
+  "outcome_labels": [
+    "no_clear_bias",
+    "insufficient_context"
+  ],
+  "threshold": 0.4,
+  "thresholds": {
+    "confirmation_bias": 0.4,
+    "anchoring_bias": 0.4,
+    "availability_heuristic": 0.4,
+    "overconfidence_bias": 0.4,
+    "in_group_bias": 0.4,
+    "sunk_cost_fallacy": 0.4
+  },
+  "macro": {
+    "precision": 0.5555555555555555,
+    "recall": 0.5694444444444444,
+    "f1": 0.4952380952380952
+  },
+  "micro": {
+    "precision": 0.5789473684210527,
+    "recall": 0.55,
+    "f1": 0.5641025641025641
+  },
+  "outcome": {
+    "definition": "Binary application-level outcome: any gold bias label vs no_clear_bias; any predicted bias above threshold vs no predicted bias.",
+    "precision": 0.8666666666666667,
+    "recall": 0.7222222222222222,
+    "f1": 0.7878787878787877,
+    "accuracy": 0.6818181818181818,
+    "support_positive": 18,
+    "support_negative": 4,
+    "confusion": {
+      "tp": 13,
+      "fp": 2,
+      "fn": 5,
+      "tn": 2
+    }
+  },
+  "per_class": [
+    {
+      "label": "confirmation_bias",
+      "name": "Confirmation bias",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3,
+      "predicted": 0,
+      "confusion": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "tn": 19
+      }
+    },
+    {
+      "label": "anchoring_bias",
+      "name": "Anchoring bias",
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "support": 3,
+      "predicted": 6,
+      "confusion": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 0,
+        "tn": 16
+      }
+    },
+    {
+      "label": "availability_heuristic",
+      "name": "Availability heuristic",
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 4,
+      "predicted": 1,
+      "confusion": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "tn": 18
+      }
+    },
+    {
+      "label": "overconfidence_bias",
+      "name": "Overconfidence bias",
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1": 0.5714285714285714,
+      "support": 4,
+      "predicted": 3,
+      "confusion": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "tn": 17
+      }
+    },
+    {
+      "label": "in_group_bias",
+      "name": "In-group bias",
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "support": 3,
+      "predicted": 6,
+      "confusion": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 0,
+        "tn": 16
+      }
+    },
+    {
+      "label": "sunk_cost_fallacy",
+      "name": "Sunk-cost fallacy",
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "support": 3,
+      "predicted": 3,
+      "confusion": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "tn": 18
+      }
+    }
+  ],
+  "evidence": {
+    "evaluated": true,
+    "hit_rate": 1.0,
+    "examples_checked": 11,
+    "note": "Approximate overlap between predicted evidence and gold synthetic spans. This is a localization check, not a measure of explanation quality or causal validity."
+  },
+  "warnings": [
+    "All evaluation examples are synthetic or illustrative. These metrics verify the pipeline and must not be presented as real-world performance.",
+    "Only 22 evaluation examples are available; estimates are unstable.",
+    "12 insufficient_context example(s) were excluded because that outcome is decided by deterministic rules, not the model.",
+    "Per-label test support is below 5 for: confirmation_bias, anchoring_bias, availability_heuristic, overconfidence_bias, in_group_bias, sunk_cost_fallacy. Treat those per-label estimates as descriptive only.",
+    "Outcome metrics treat any predicted bias as 'bias_detected' and the absence of a predicted bias as 'no_clear_bias'; they are not a calibrated probability.",
+    "Decision thresholds: single global threshold selected on the validation split. The test split was not used to choose thresholds."
+  ],
+  "dataset_sha256": "b593d687d6638346bdfa17e978836303b1d30d3646cb56bfd03c255954178122",
+  "records_sha256": "f89de2d7fb61a57f61d5d671c16d6645207e0b8c525658c63d3a3653713097f0",
+  "split_sha256": "da4738351467e429f1240dbe8ae34dba00da6bf3a6aa459e4aa1b30552894b11",
+  "model_artifact_sha256": "bb03d19e6c1f57710c03e663c613f15f19a3fe589892811e7d8a187bcde26337",
+  "model_training_dataset_fingerprint": "f89de2d7fb61a57f61d5d671c16d6645207e0b8c525658c63d3a3653713097f0"
+}

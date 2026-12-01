@@ -1,0 +1,20 @@
+=== Annotation Agreement Report ===
+Total examples: 1
+Double-annotated: 0 (0.0%)
+Missing labels: 0
+Unresolved disagreements (pairwise): 0
+
+confirmation_bias: pairs=0 raw=None kappa=None alpha=None
+anchoring_bias: pairs=0 raw=None kappa=None alpha=None
+availability_heuristic: pairs=0 raw=None kappa=None alpha=None
+overconfidence_bias: pairs=0 raw=None kappa=None alpha=None
+in_group_bias: pairs=0 raw=None kappa=None alpha=None
+sunk_cost_fallacy: pairs=0 raw=None kappa=None alpha=None
+
+Warnings:
+  - confirmation_bias: no complete pairs available
+  - anchoring_bias: no complete pairs available
+  - availability_heuristic: no complete pairs available
+  - overconfidence_bias: no complete pairs available
+  - in_group_bias: no complete pairs available
+  - sunk_cost_fallacy: no complete pairs available

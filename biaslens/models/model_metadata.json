@@ -1,0 +1,75 @@
+{
+  "model_type": "tfidf_logistic_regression_one_vs_rest",
+  "version": "biaslens-tfidf-lr-20261027T065400Z-74d0f9e2",
+  "trained_at": "2026-10-27T06:54:00.893927+00:00",
+  "demonstration_mode": true,
+  "synthetic_training_data": true,
+  "datasets": [
+    "synthetic_biaslens_dev_v1"
+  ],
+  "n_train": 72,
+  "n_usable_train": 72,
+  "n_validation": 18,
+  "n_test": 18,
+  "labels": [
+    "confirmation_bias",
+    "anchoring_bias",
+    "availability_heuristic",
+    "overconfidence_bias",
+    "in_group_bias",
+    "sunk_cost_fallacy"
+  ],
+  "outcome_labels": [
+    "no_clear_bias",
+    "insufficient_context"
+  ],
+  "excluded_labels": [],
+  "dataset_fingerprint": "f89de2d7fb61a57f61d5d671c16d6645207e0b8c525658c63d3a3653713097f0",
+  "split_fingerprints": {
+    "train": "db6c763df231e432bec9a9f245b0a9646d989dc6c9767d644dc9731280cf7e11",
+    "validation": "20a8ae6ada4d7150903d7e4650d26b18cebcb39d5639e1feb0fc08f4dde8dfd0",
+    "test": "da4738351467e429f1240dbe8ae34dba00da6bf3a6aa459e4aa1b30552894b11"
+  },
+  "training_labels_fingerprint": "ea17bbbe5e594fd547dd59caf66a8870758220d76aa360910d44c58fb492bf85",
+  "calibration": "sigmoid (Platt) via CalibratedClassifierCV, 3-fold CV on the training split",
+  "calibrated": true,
+  "thresholds": {
+    "confirmation_bias": 0.4,
+    "anchoring_bias": 0.4,
+    "availability_heuristic": 0.4,
+    "overconfidence_bias": 0.4,
+    "in_group_bias": 0.4,
+    "sunk_cost_fallacy": 0.4
+  },
+  "random_seed": 42,
+  "feature_config": {
+    "type": "tfidf",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "min_df": 1
+  },
+  "warnings": [
+    "Trained on synthetic/illustrative data; evaluation metrics do not represent real-world performance.",
+    "A single decision threshold of 0.40 was selected on 22 validation example(s) (macro F1 0.51, micro F1 0.52).",
+    "The test split was not used to choose the threshold."
+  ],
+  "threshold_selection": {
+    "method": "single global threshold selected on the validation split",
+    "search_space": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6
+    ],
+    "default": 0.5,
+    "note": "A global threshold is used because the validation split is small. The test split was never used for threshold selection."
+  },
+  "artifact_sha256": "bb03d19e6c1f57710c03e663c613f15f19a3fe589892811e7d8a187bcde26337"
+}

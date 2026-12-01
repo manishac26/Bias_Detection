@@ -1,0 +1,26 @@
+=== Annotation Agreement Report ===
+Total examples: 1
+Double-annotated: 1 (100.0%)
+Missing labels: 0
+Unresolved disagreements (pairwise): 0
+
+confirmation_bias: pairs=1 raw=1.0 kappa=None alpha=None
+anchoring_bias: pairs=1 raw=1.0 kappa=None alpha=None
+availability_heuristic: pairs=1 raw=1.0 kappa=None alpha=None
+overconfidence_bias: pairs=1 raw=1.0 kappa=None alpha=None
+in_group_bias: pairs=1 raw=1.0 kappa=None alpha=None
+sunk_cost_fallacy: pairs=1 raw=1.0 kappa=None alpha=None
+
+Warnings:
+  - confirmation_bias: only 1 pairs - statistics may be unreliable
+  - confirmation_bias: low/high prevalence for annotator 1 - kappa may be unstable
+  - anchoring_bias: only 1 pairs - statistics may be unreliable
+  - anchoring_bias: low/high prevalence for annotator 1 - kappa may be unstable
+  - availability_heuristic: only 1 pairs - statistics may be unreliable
+  - availability_heuristic: low/high prevalence for annotator 1 - kappa may be unstable
+  - overconfidence_bias: only 1 pairs - statistics may be unreliable
+  - overconfidence_bias: low/high prevalence for annotator 1 - kappa may be unstable
+  - in_group_bias: only 1 pairs - statistics may be unreliable
+  - in_group_bias: low/high prevalence for annotator 1 - kappa may be unstable
+  - sunk_cost_fallacy: only 1 pairs - statistics may be unreliable
+  - sunk_cost_fallacy: low/high prevalence for annotator 1 - kappa may be unstable

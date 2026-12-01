@@ -1,0 +1,226 @@
+[
+  {
+    "label": "confirmation_bias",
+    "name": "Confirmation bias",
+    "definition": "A tendency to seek, interpret, remember, or weight information in a way that supports an existing belief, hypothesis, or preferred conclusion.",
+    "typical_pattern": "The reasoning mentions only supporting evidence, discounts contrary evidence without examination, or describes a search process that was restricted to agreeable sources.",
+    "example": "I only read the reviews that praised the plan, because the negative ones were probably written by people who did not understand it.",
+    "counterexamples": [
+      "The speaker acknowledges contrary evidence and explains why it is weaker using explicit, checkable criteria.",
+      "The reasoning describes a deliberate search for disconfirming evidence and reports what was found.",
+      "A confident statement is paired with a named evidence source and an explicit uncertainty range."
+    ],
+    "corrective_questions": [
+      "What evidence would change your mind, and have you looked for it?",
+      "Which sources disagree, and what is their strongest argument?",
+      "Did you evaluate the contrary evidence with the same standard as the supporting evidence?"
+    ],
+    "review_techniques": [
+      "Pre-commit to falsification criteria before reviewing evidence.",
+      "Assign a reviewer to argue the opposite case.",
+      "Create an evidence table with supporting, conflicting, and missing information."
+    ],
+    "potential_impact": "Contradictory evidence may be overlooked, producing an overly narrow view of the decision and reducing the chance of catching a costly error.",
+    "recommendation": "Actively collect and evaluate disconfirming evidence, document why it is weaker or stronger, and state what would change the conclusion.",
+    "sources": [
+      "Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220.",
+      "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+    ],
+    "source_note": "Definitions are original summaries written for this project. The Cognitive Biases Knowledge Dataset (CC BY-NC-SA 4.0) was inspected but its text was not copied."
+  },
+  {
+    "label": "anchoring_bias",
+    "name": "Anchoring bias",
+    "definition": "A tendency for an initial value, estimate, or piece of information to pull subsequent judgments toward it, even when the initial anchor is arbitrary or weakly supported.",
+    "typical_pattern": "An early number, quote, first impression, or opening proposal becomes the reference point, and later estimates are adjusted only slightly from it.",
+    "example": "The first estimate was 20%, and every later forecast we discussed stayed within a point or two of that number.",
+    "counterexamples": [
+      "The initial figure is explicitly treated as one input and is replaced after independent estimation.",
+      "The reasoning explains why the anchor is irrelevant and uses a separately derived range.",
+      "Multiple independent estimates are combined rather than adjusted from a single starting value."
+    ],
+    "corrective_questions": [
+      "Would your estimate change if the first number had never been mentioned?",
+      "What independent evidence supports this value, apart from the initial anchor?",
+      "What is the full plausible range, and where did its endpoints come from?"
+    ],
+    "review_techniques": [
+      "Generate an independent estimate before seeing any proposed figure.",
+      "Use multiple independent estimators and compare their ranges.",
+      "Explicitly record and then remove the initial anchor when re-estimating."
+    ],
+    "potential_impact": "Estimates, budgets, prices, or timelines may cluster around an arbitrary starting point rather than reflecting the evidence.",
+    "recommendation": "Derive estimates from independent evidence first, then compare them with the initial figure and explain any remaining gap.",
+    "sources": [
+      "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131.",
+      "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+    ],
+    "source_note": "Definitions are original summaries written for this project. The reviewed 'Anchoring Effect' entry in the Cognitive Biases Knowledge Dataset informed topic selection only."
+  },
+  {
+    "label": "availability_heuristic",
+    "name": "Availability heuristic",
+    "definition": "A tendency to judge the likelihood or frequency of an event by how easily examples come to mind, rather than by systematic base-rate or frequency data.",
+    "typical_pattern": "A recent, vivid, memorable, or heavily reported example is used to generalize about how common or likely something is.",
+    "example": "I have seen three dramatic stories about supplier failures this month, so failures must be the normal case.",
+    "counterexamples": [
+      "The reasoning uses a documented base rate or complete incident log rather than recalled examples.",
+      "A memorable case is presented as an illustration, not as evidence of frequency.",
+      "The speaker explicitly notes that media coverage may not reflect underlying rates."
+    ],
+    "corrective_questions": [
+      "What is the base rate in the full data, not just in the examples you remember?",
+      "Why are these examples easy to recall, and is that related to how common they are?",
+      "Would the estimate change if you used a systematic sample instead of recalled cases?"
+    ],
+    "review_techniques": [
+      "Check the base rate in a complete dataset or log.",
+      "Ask what is missing from the news or memory sample.",
+      "Write down a systematic sample of cases before estimating frequency."
+    ],
+    "potential_impact": "Risks and opportunities may be over- or underestimated because vivid or recent cases dominate memory rather than representative evidence.",
+    "recommendation": "Replace recalled examples with base-rate data or a systematic sample, and state which evidence is missing.",
+    "sources": [
+      "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131.",
+      "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+    ],
+    "source_note": "Definitions are original summaries written for this project. The Cognitive Biases Knowledge Dataset was inspected but its text was not copied."
+  },
+  {
+    "label": "overconfidence_bias",
+    "name": "Overconfidence bias",
+    "definition": "A tendency to express or act on greater certainty than is warranted by the available evidence, often by understating uncertainty or downside risk.",
+    "typical_pattern": "The reasoning uses absolute certainty language, rules out failure, rejects the need for validation, or gives a point estimate without a range.",
+    "example": "There is no doubt the launch will work; we do not need a pilot or a backup plan.",
+    "counterexamples": [
+      "Strong language is justified by extensive, independently verified evidence and still includes a range or downside case.",
+      "The speaker states a high confidence level together with the conditions under which it would be wrong.",
+      "A confident recommendation includes validation steps and contingency planning."
+    ],
+    "corrective_questions": [
+      "What would have to be true for this to fail, and how likely is that?",
+      "What is the evidence for 100% certainty, and what is the track record of similar forecasts?",
+      "What validation step would most cheaply reduce the uncertainty?"
+    ],
+    "review_techniques": [
+      "Use probability ranges and a pre-mortem.",
+      "Run a small pilot or validation test before committing.",
+      "Ask a calibrated outsider to estimate the chance of failure."
+    ],
+    "potential_impact": "Downside scenarios, uncertainty, and contrary evidence may be underweighted, increasing exposure to avoidable losses.",
+    "recommendation": "Replace absolute certainty with an explicit probability or range, run a cheap validation step, and document a downside plan.",
+    "sources": [
+      "Moore, D. A., & Healy, P. J. (2008). The trouble with overconfidence. Psychological Review, 115(2), 502-517.",
+      "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+    ],
+    "source_note": "Definitions are original summaries written for this project. The Cognitive Biases Knowledge Dataset was inspected but its text was not copied."
+  },
+  {
+    "label": "in_group_bias",
+    "name": "In-group bias",
+    "definition": "A tendency to favor people perceived as members of one's own group, or to give their views and qualifications more weight than those of outsiders.",
+    "typical_pattern": "Shared affiliation, background, team membership, or familiarity is used as a reason to prefer a person or proposal, in place of job-related or decision-relevant criteria.",
+    "example": "I will hire this candidate because they went to my college, so I do not need to compare their assessment scores with the other applicants.",
+    "counterexamples": [
+      "Shared background is treated as one minor data point and is not used in place of relevant criteria.",
+      "The same evaluation rubric is applied to in-group and out-group candidates.",
+      "The reasoning explains why group membership is genuinely relevant to the task and how it was verified."
+    ],
+    "corrective_questions": [
+      "Would you apply the same standard if this person were from a different group?",
+      "Which decision-relevant criteria does this person meet, independent of group membership?",
+      "Have outsiders been evaluated with the same rubric and given the same information?"
+    ],
+    "review_techniques": [
+      "Use a blinded or structured scorecard with predefined criteria.",
+      "Compare in-group and out-group candidates side by side on the same evidence.",
+      "Include a reviewer who is outside the group."
+    ],
+    "potential_impact": "Qualified outsiders may be overlooked, and group loyalty can substitute for evidence, reducing decision quality and fairness.",
+    "recommendation": "Evaluate all options with the same predefined decision criteria and require evidence that is independent of group membership.",
+    "sources": [
+      "Tajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The Social Psychology of Intergroup Relations (pp. 33-47). Brooks/Cole."
+    ],
+    "source_note": "Definitions are original summaries written for this project. The Cognitive Biases Knowledge Dataset was inspected but its text was not copied."
+  },
+  {
+    "label": "sunk_cost_fallacy",
+    "name": "Sunk-cost fallacy",
+    "definition": "A tendency to continue a decision or investment primarily because of resources already spent, rather than because of its expected future value.",
+    "typical_pattern": "Past spending, time, effort, or emotional investment is presented as a reason to continue, even when the expected future return no longer justifies it.",
+    "example": "We have already spent two million dollars on this project, so we should keep going even though the updated forecast is negative.",
+    "counterexamples": [
+      "Past spending is mentioned only as history, and the continuation decision is based on future costs and benefits.",
+      "The reasoning explicitly states that sunk costs are irrelevant and compares remaining options on expected value.",
+      "The speaker explains why a future milestone, not the prior investment, justifies continuing."
+    ],
+    "corrective_questions": [
+      "If you had not already spent this money, would you start the project today?",
+      "What are the future costs and benefits from this point forward?",
+      "Would continuing be justified by evidence that does not mention past spending?"
+    ],
+    "review_techniques": [
+      "Reframe the choice as a fresh decision from today forward.",
+      "Separate sunk costs from incremental costs and benefits.",
+      "Ask an outsider who has no attachment to the prior investment."
+    ],
+    "potential_impact": "Resources may be committed to a failing course of action because stopping feels like admitting a past loss, increasing the total loss.",
+    "recommendation": "Ignore sunk costs in the forward-looking comparison and decide whether the remaining investment is justified by expected future returns.",
+    "sources": [
+      "Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124-140.",
+      "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+    ],
+    "source_note": "Definitions are original summaries written for this project. The reviewed 'Sunk Cost Effect' entry in the Cognitive Biases Knowledge Dataset informed topic selection only."
+  },
+  {
+    "label": "no_clear_bias",
+    "name": "No clear bias detected",
+    "definition": "No supported bias category passed its decision threshold for the supplied text. This is an absence of a detected pattern, not proof that the reasoning is unbiased.",
+    "typical_pattern": "The reasoning is balanced, uses explicit criteria, acknowledges uncertainty, considers alternatives, or is too generic for a specific pattern to be identified.",
+    "example": "The evidence is mixed. We will run a small pilot and compare both options on the same criteria before deciding.",
+    "counterexamples": [
+      "A subtle bias may be present but not expressed with recognizable textual cues.",
+      "The classifier can miss biases in short, indirect, or unusually phrased reasoning.",
+      "Neutral language can still accompany a biased decision process."
+    ],
+    "corrective_questions": [
+      "What evidence would change the decision?",
+      "Have alternatives and contrary evidence been considered?",
+      "Are the decision criteria explicit and consistently applied?"
+    ],
+    "review_techniques": [
+      "Run a decision audit even when no pattern is detected.",
+      "Ask a colleague to challenge the reasoning.",
+      "Document assumptions and what would falsify the conclusion."
+    ],
+    "potential_impact": "A false sense that the reasoning has been certified as objective, even though the analysis is limited.",
+    "recommendation": "Treat this as a limited negative result. Continue with ordinary decision-review practices and do not use it to justify skipping scrutiny.",
+    "sources": [],
+    "source_note": "This outcome is defined by the application's thresholding and abstention rules, not by a dataset label."
+  },
+  {
+    "label": "insufficient_context",
+    "name": "Insufficient context",
+    "definition": "The supplied text is too short, too vague, or lacks enough stated reasoning for a reliable assessment.",
+    "typical_pattern": "The input is a brief preference, a single imperative, or a fragment without reasons, evidence, or decision criteria.",
+    "example": "Let's go with option A.",
+    "counterexamples": [
+      "A short statement may still contain a clear cue if it includes an explicit reason.",
+      "A long statement may still lack reasoning if it only repeats a preference."
+    ],
+    "corrective_questions": [
+      "What reasons support this choice?",
+      "What evidence was considered, and what alternatives were rejected?",
+      "What criteria are being used to compare the options?"
+    ],
+    "review_techniques": [
+      "Write down the decision, the options, the criteria, and the evidence.",
+      "State the strongest argument against the preferred option.",
+      "Record the uncertainty and the next information-gathering step."
+    ],
+    "potential_impact": "Any automated analysis would be unreliable; acting on it could create false confidence.",
+    "recommendation": "Add the reasoning, evidence, alternatives, and criteria, then analyze the decision again.",
+    "sources": [],
+    "source_note": "This outcome is determined by deterministic input-sufficiency rules, not by a machine-learning classifier."
+  }
+]

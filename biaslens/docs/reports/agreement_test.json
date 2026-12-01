@@ -1,0 +1,77 @@
+{
+  "assumptions": [
+    "Six labels treated as independent binary variables (not mutually exclusive).",
+    "Missing labels are never treated as negatives.",
+    "Only pairs of annotations are used for pairwise metrics where applicable.",
+    "Low prevalence/small samples can make kappa/alpha unreliable or undefined."
+  ],
+  "total_examples": 1,
+  "double_annotated_examples": 0,
+  "overall_double_annotation_coverage": 0.0,
+  "per_label": {
+    "confirmation_bias": {
+      "pairs": 0,
+      "raw_agreement": null,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": null,
+      "prevalence_annotator_2": null,
+      "reason": "Insufficient double-annotated pairs with complete labels."
+    },
+    "anchoring_bias": {
+      "pairs": 0,
+      "raw_agreement": null,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": null,
+      "prevalence_annotator_2": null,
+      "reason": "Insufficient double-annotated pairs with complete labels."
+    },
+    "availability_heuristic": {
+      "pairs": 0,
+      "raw_agreement": null,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": null,
+      "prevalence_annotator_2": null,
+      "reason": "Insufficient double-annotated pairs with complete labels."
+    },
+    "overconfidence_bias": {
+      "pairs": 0,
+      "raw_agreement": null,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": null,
+      "prevalence_annotator_2": null,
+      "reason": "Insufficient double-annotated pairs with complete labels."
+    },
+    "in_group_bias": {
+      "pairs": 0,
+      "raw_agreement": null,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": null,
+      "prevalence_annotator_2": null,
+      "reason": "Insufficient double-annotated pairs with complete labels."
+    },
+    "sunk_cost_fallacy": {
+      "pairs": 0,
+      "raw_agreement": null,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": null,
+      "prevalence_annotator_2": null,
+      "reason": "Insufficient double-annotated pairs with complete labels."
+    }
+  },
+  "warnings": [
+    "confirmation_bias: no complete pairs available",
+    "anchoring_bias: no complete pairs available",
+    "availability_heuristic: no complete pairs available",
+    "overconfidence_bias: no complete pairs available",
+    "in_group_bias: no complete pairs available",
+    "sunk_cost_fallacy: no complete pairs available"
+  ],
+  "missing_labels_count": 0,
+  "unresolved_disagreements": 0
+}

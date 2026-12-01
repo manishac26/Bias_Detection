@@ -1,0 +1,306 @@
+{
+  "fingerprint": "f89de2d7fb61a57f61d5d671c16d6645207e0b8c525658c63d3a3653713097f0",
+  "rows": 128,
+  "schema_fields": [
+    "evidence_spans",
+    "group_id",
+    "labels",
+    "license",
+    "reasoning",
+    "scenario",
+    "source",
+    "source_id",
+    "source_row",
+    "split",
+    "synthetic",
+    "text"
+  ],
+  "validation": {
+    "valid": true,
+    "rows": 128,
+    "label_counts": {
+      "confirmation_bias": 19,
+      "anchoring_bias": 17,
+      "availability_heuristic": 17,
+      "overconfidence_bias": 19,
+      "in_group_bias": 17,
+      "sunk_cost_fallacy": 17,
+      "no_clear_bias": 18,
+      "insufficient_context": 12
+    },
+    "split_counts": {
+      "train": 72,
+      "validation": 22,
+      "test": 34
+    },
+    "split_label_counts": {
+      "train": {
+        "confirmation_bias": 13,
+        "anchoring_bias": 11,
+        "availability_heuristic": 10,
+        "overconfidence_bias": 10,
+        "in_group_bias": 11,
+        "sunk_cost_fallacy": 11,
+        "no_clear_bias": 10
+      },
+      "validation": {
+        "confirmation_bias": 3,
+        "anchoring_bias": 3,
+        "availability_heuristic": 3,
+        "overconfidence_bias": 5,
+        "in_group_bias": 3,
+        "sunk_cost_fallacy": 3,
+        "no_clear_bias": 4
+      },
+      "test": {
+        "confirmation_bias": 3,
+        "anchoring_bias": 3,
+        "availability_heuristic": 4,
+        "overconfidence_bias": 4,
+        "in_group_bias": 3,
+        "sunk_cost_fallacy": 3,
+        "no_clear_bias": 4,
+        "insufficient_context": 12
+      }
+    },
+    "labels_per_record": {
+      "1": 120,
+      "2": 8
+    },
+    "duplicate_count": 0,
+    "duplicate_scenario_count": 1,
+    "cross_split_scenario_count": 0,
+    "cross_split_group_count": 0,
+    "group_count": 127,
+    "sources": {
+      "synthetic_biaslens_dev_v1": 128
+    },
+    "synthetic_fraction": 1.0,
+    "provenance_counts": {
+      "source_id": 128,
+      "license": 128
+    },
+    "errors": [],
+    "warnings": [
+      {
+        "row": null,
+        "field": "labels",
+        "message": "12 record(s) labeled insufficient_context are rule-based and excluded from supervised model training.",
+        "severity": "warning"
+      },
+      {
+        "row": 19,
+        "field": "scenario",
+        "message": "The same scenario appears 2 times; verify that the examples are not near-duplicates.",
+        "severity": "warning"
+      }
+    ],
+    "preview": [
+      {
+        "text": "I only looked at the reviews that praised the product because I already knew it was the right choice. The negative reviews must be from people who used it wrong.",
+        "labels": [
+          "confirmation_bias"
+        ],
+        "split": "train"
+      },
+      {
+        "text": "The market research supports our plan, so I am not going to spend time on the competing report that reaches the opposite conclusion.",
+        "labels": [
+          "confirmation_bias"
+        ],
+        "split": "train"
+      },
+      {
+        "text": "I searched for articles confirming that remote work lowers productivity; I ignored the studies showing no effect.",
+        "labels": [
+          "confirmation_bias"
+        ],
+        "split": "train"
+      },
+      {
+        "text": "Every time someone raises a concern about the acquisition, I explain it away. The deal still fits what I believed from the start.",
+        "labels": [
+          "confirmation_bias"
+        ],
+        "split": "train"
+      },
+      {
+        "text": "We asked the team for feedback, but only the positive comments were included in the final summary.",
+        "labels": [
+          "confirmation_bias"
+        ],
+        "split": "train"
+      }
+    ]
+  },
+  "duplicates": {
+    "text": {
+      "duplicate_groups": 0,
+      "duplicate_records": 0,
+      "cross_split_groups": 0,
+      "groups": []
+    },
+    "reasoning": {
+      "duplicate_groups": 0,
+      "duplicate_records": 0,
+      "cross_split_groups": 0,
+      "groups": []
+    },
+    "scenario": {
+      "duplicate_groups": 1,
+      "duplicate_records": 1,
+      "cross_split_groups": 0,
+      "groups": [
+        {
+          "value_preview": "forecasting product adoption.",
+          "rows": [
+            19,
+            49
+          ],
+          "count": 2,
+          "splits": [
+            "test"
+          ],
+          "cross_split": false
+        }
+      ]
+    }
+  },
+  "near_duplicates": {
+    "threshold": 0.9,
+    "pairs_searched": 325,
+    "max_similarity": 0.5279236294048617,
+    "max_cross_split_similarity": 0.5279236294048617,
+    "max_pair": {
+      "similarity": 0.5279236294048617,
+      "a_row": 53,
+      "b_row": 119,
+      "a_split": "train",
+      "b_split": "test",
+      "a_labels": [
+        "overconfidence_bias"
+      ],
+      "b_labels": [
+        "insufficient_context"
+      ],
+      "a_preview": "The decision is obvious, and anyone who disagrees is simply mistaken.",
+      "b_preview": "The decision seems obvious.",
+      "cross_split": true
+    },
+    "pairs": [],
+    "pair_count": 0,
+    "cross_split_pair_count": 0
+  },
+  "labels": {
+    "confirmation_bias": {
+      "total": 19,
+      "by_split": {
+        "train": 13,
+        "validation": 3,
+        "test": 3
+      },
+      "is_model_label": true,
+      "is_outcome_label": false
+    },
+    "anchoring_bias": {
+      "total": 17,
+      "by_split": {
+        "train": 11,
+        "validation": 3,
+        "test": 3
+      },
+      "is_model_label": true,
+      "is_outcome_label": false
+    },
+    "availability_heuristic": {
+      "total": 17,
+      "by_split": {
+        "train": 10,
+        "validation": 3,
+        "test": 4
+      },
+      "is_model_label": true,
+      "is_outcome_label": false
+    },
+    "overconfidence_bias": {
+      "total": 19,
+      "by_split": {
+        "train": 10,
+        "validation": 5,
+        "test": 4
+      },
+      "is_model_label": true,
+      "is_outcome_label": false
+    },
+    "in_group_bias": {
+      "total": 17,
+      "by_split": {
+        "train": 11,
+        "validation": 3,
+        "test": 3
+      },
+      "is_model_label": true,
+      "is_outcome_label": false
+    },
+    "sunk_cost_fallacy": {
+      "total": 17,
+      "by_split": {
+        "train": 11,
+        "validation": 3,
+        "test": 3
+      },
+      "is_model_label": true,
+      "is_outcome_label": false
+    },
+    "no_clear_bias": {
+      "total": 18,
+      "by_split": {
+        "train": 10,
+        "validation": 4,
+        "test": 4
+      },
+      "is_model_label": false,
+      "is_outcome_label": true
+    },
+    "insufficient_context": {
+      "total": 12,
+      "by_split": {
+        "train": 0,
+        "validation": 0,
+        "test": 12
+      },
+      "is_model_label": false,
+      "is_outcome_label": true
+    }
+  },
+  "scenarios": {
+    "unique": 127,
+    "max_records_per_scenario": 2,
+    "top_reused": [
+      {
+        "scenario": "forecasting product adoption.",
+        "count": 2
+      }
+    ]
+  },
+  "groups": {
+    "unique": 127,
+    "max_records_per_group": 2
+  },
+  "sources": {
+    "synthetic_biaslens_dev_v1": 128
+  },
+  "licenses": {
+    "Synthetic; repository-generated example": 128
+  },
+  "reasoning_word_counts": {
+    "count": 128,
+    "min": 3,
+    "median": 17.5,
+    "mean": 16.7890625,
+    "max": 30
+  },
+  "warnings": [],
+  "dataset": "data/development/biaslens_dev.jsonl",
+  "dataset_sha256": "b593d687d6638346bdfa17e978836303b1d30d3646cb56bfd03c255954178122"
+}

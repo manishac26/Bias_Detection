@@ -1,0 +1,10 @@
+{
+  "input": "tests/fixtures/annotation/pilot_a1.jsonl",
+  "total_records": 1,
+  "errors": 0,
+  "warnings": 0,
+  "issues": [],
+  "duplicate_submissions": [],
+  "double_annotated_examples": 0,
+  "double_annotated_coverage": 0.0
+}

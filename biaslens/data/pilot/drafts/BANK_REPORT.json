@@ -1,0 +1,38 @@
+{
+  "total_drafts": 60,
+  "domains": {
+    "Hiring": 5,
+    "Business investment": 5,
+    "Project management": 5,
+    "Product selection": 5,
+    "Health (general)": 5,
+    "Education": 5,
+    "Team collaboration": 5,
+    "Resource allocation": 5,
+    "Purchasing": 5,
+    "Risk assessment": 5,
+    "Vendor selection": 5,
+    "Strategic planning": 5
+  },
+  "unique_groups": 20,
+  "statuses": {
+    "workflow_status": {
+      "draft": 60
+    }
+  },
+  "provenance": {
+    "all_purpose_created": true,
+    "creation_method": {
+      "purpose_created": 60
+    }
+  },
+  "permissions": {
+    "all_unknown": true
+  },
+  "annotation_eligible": 0,
+  "human_reviewed": false,
+  "independent_annotations": 0,
+  "in_training_dataset": false,
+  "duplicates_detected": 0,
+  "notes": "Drafts only; no annotations, no permissions, not in training set"
+}

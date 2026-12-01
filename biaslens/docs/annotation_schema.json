@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://biaslens.local/schemas/annotation.schema.json",
+  "title": "BiasLens annotation record",
+  "description": "A single human-annotated decision-reasoning record. Canonical training records use the same labels and evidence-span fields.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "record_id",
+    "text",
+    "scenario",
+    "reasoning",
+    "labels",
+    "outcome",
+    "annotator_id",
+    "annotation_round",
+    "confidence",
+    "source",
+    "license"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable identifier used for adjudication and deduplication."
+    },
+    "source_id": {
+      "type": "string",
+      "description": "Original source identifier, if the record came from an external corpus."
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Explicit licence or synthetic-data declaration."
+    },
+    "group_id": {
+      "type": "string",
+      "description": "Template, user, conversation, or scenario family. All records in a group must stay in one split."
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical scenario + reasoning text used for leakage checks."
+    },
+    "scenario": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reasoning": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The reasoning text the classifier actually sees."
+    },
+    "labels": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "confirmation_bias",
+          "anchoring_bias",
+          "availability_heuristic",
+          "overconfidence_bias",
+          "in_group_bias",
+          "sunk_cost_fallacy",
+          "no_clear_bias",
+          "insufficient_context"
+        ]
+      }
+    },
+    "outcome": {
+      "enum": ["bias_present", "no_clear", "insufficient"]
+    },
+    "confidence": {
+      "enum": ["low", "medium", "high"],
+      "description": "Annotator confidence in the label assignment, not model confidence."
+    },
+    "evidence_spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "quote", "start", "end"],
+        "properties": {
+          "field": {"enum": ["scenario", "reasoning"]},
+          "quote": {"type": "string", "minLength": 1},
+          "start": {"type": "integer", "minimum": 0},
+          "end": {"type": "integer", "minimum": 1},
+          "rationale": {
+            "type": "string",
+            "description": "Why this text supports the label; optional but encouraged."
+          }
+        }
+      }
+    },
+    "annotator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "annotation_round": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "annotation_status": {
+      "enum": ["draft", "independent", "adjudicated", "rejected"]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "adjudication": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "adjudicator_id": {"type": "string"},
+        "resolved_labels": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "confirmation_bias",
+              "anchoring_bias",
+              "availability_heuristic",
+              "overconfidence_bias",
+              "in_group_bias",
+              "sunk_cost_fallacy",
+              "no_clear_bias",
+              "insufficient_context"
+            ]
+          }
+        },
+        "resolution_note": {"type": "string"}
+      }
+    },
+    "split": {
+      "enum": ["train", "validation", "test", null]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "collected_at": {"type": "string"},
+        "collection_method": {"type": "string"},
+        "consent_status": {"type": "string"},
+        "pii_review": {"type": "string"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"outcome": {"const": "bias_present"}},
+        "required": ["outcome"]
+      },
+      "then": {
+        "properties": {
+          "labels": {
+            "items": {
+              "enum": [
+                "confirmation_bias",
+                "anchoring_bias",
+                "availability_heuristic",
+                "overconfidence_bias",
+                "in_group_bias",
+                "sunk_cost_fallacy"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {"outcome": {"const": "no_clear"}},
+        "required": ["outcome"]
+      },
+      "then": {
+        "properties": {"labels": {"const": ["no_clear_bias"]}}
+      }
+    },
+    {
+      "if": {
+        "properties": {"outcome": {"const": "insufficient"}},
+        "required": ["outcome"]
+      },
+      "then": {
+        "properties": {"labels": {"const": ["insufficient_context"]}}
+      }
+    }
+  ]
+}

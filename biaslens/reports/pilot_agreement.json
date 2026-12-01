@@ -1,0 +1,101 @@
+{
+  "assumptions": [
+    "Six labels treated as independent binary variables (not mutually exclusive).",
+    "Missing labels are never treated as negatives.",
+    "Only pairs of annotations are used for pairwise metrics where applicable.",
+    "Low prevalence/small samples can make kappa/alpha unreliable or undefined."
+  ],
+  "total_examples": 1,
+  "double_annotated_examples": 1,
+  "overall_double_annotation_coverage": 1.0,
+  "per_label": {
+    "confirmation_bias": {
+      "pairs": 1,
+      "raw_agreement": 1.0,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": 1.0,
+      "prevalence_annotator_2": 1.0,
+      "positive_count_annotator_1": 1,
+      "negative_count_annotator_1": 0,
+      "positive_count_annotator_2": 1,
+      "negative_count_annotator_2": 0
+    },
+    "anchoring_bias": {
+      "pairs": 1,
+      "raw_agreement": 1.0,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": 0.0,
+      "prevalence_annotator_2": 0.0,
+      "positive_count_annotator_1": 0,
+      "negative_count_annotator_1": 1,
+      "positive_count_annotator_2": 0,
+      "negative_count_annotator_2": 1
+    },
+    "availability_heuristic": {
+      "pairs": 1,
+      "raw_agreement": 1.0,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": 0.0,
+      "prevalence_annotator_2": 0.0,
+      "positive_count_annotator_1": 0,
+      "negative_count_annotator_1": 1,
+      "positive_count_annotator_2": 0,
+      "negative_count_annotator_2": 1
+    },
+    "overconfidence_bias": {
+      "pairs": 1,
+      "raw_agreement": 1.0,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": 0.0,
+      "prevalence_annotator_2": 0.0,
+      "positive_count_annotator_1": 0,
+      "negative_count_annotator_1": 1,
+      "positive_count_annotator_2": 0,
+      "negative_count_annotator_2": 1
+    },
+    "in_group_bias": {
+      "pairs": 1,
+      "raw_agreement": 1.0,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": 0.0,
+      "prevalence_annotator_2": 0.0,
+      "positive_count_annotator_1": 0,
+      "negative_count_annotator_1": 1,
+      "positive_count_annotator_2": 0,
+      "negative_count_annotator_2": 1
+    },
+    "sunk_cost_fallacy": {
+      "pairs": 1,
+      "raw_agreement": 1.0,
+      "cohens_kappa": null,
+      "krippendorff_alpha": null,
+      "prevalence_annotator_1": 0.0,
+      "prevalence_annotator_2": 0.0,
+      "positive_count_annotator_1": 0,
+      "negative_count_annotator_1": 1,
+      "positive_count_annotator_2": 0,
+      "negative_count_annotator_2": 1
+    }
+  },
+  "warnings": [
+    "confirmation_bias: only 1 pairs - statistics may be unreliable",
+    "confirmation_bias: low/high prevalence for annotator 1 - kappa may be unstable",
+    "anchoring_bias: only 1 pairs - statistics may be unreliable",
+    "anchoring_bias: low/high prevalence for annotator 1 - kappa may be unstable",
+    "availability_heuristic: only 1 pairs - statistics may be unreliable",
+    "availability_heuristic: low/high prevalence for annotator 1 - kappa may be unstable",
+    "overconfidence_bias: only 1 pairs - statistics may be unreliable",
+    "overconfidence_bias: low/high prevalence for annotator 1 - kappa may be unstable",
+    "in_group_bias: only 1 pairs - statistics may be unreliable",
+    "in_group_bias: low/high prevalence for annotator 1 - kappa may be unstable",
+    "sunk_cost_fallacy: only 1 pairs - statistics may be unreliable",
+    "sunk_cost_fallacy: low/high prevalence for annotator 1 - kappa may be unstable"
+  ],
+  "missing_labels_count": 0,
+  "unresolved_disagreements": 0
+}
